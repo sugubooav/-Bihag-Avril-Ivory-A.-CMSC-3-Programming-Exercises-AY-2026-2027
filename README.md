@@ -2,9 +2,9 @@
 
 Programming Exercises and Laboratory Activities, AY 2026-2027
 
-- **Name:** Bihag, Avril Ivory A.
-- **Program:** 1BSCS
-- **Section:** N-1L
+**Name:** Bihag, Avril Ivory A.
+**Program:** 1BSCS
+**Section:** N-1L
 
 ## Laboratory Activities
 
