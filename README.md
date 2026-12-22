@@ -28,3 +28,7 @@ Programming Exercises and Laboratory Activities, AY 2026-2027
 - **By:** Bihag
 - **File names:** profile-styled.html, pbb.html, style.css
 
+### Final Project Website: SoCollegeMed (SoCMed)
+- **By:** Bihag, Bureros
+- **Link:** [View the repository](https://github.com/sugubooav/socmed-design.git)
+
