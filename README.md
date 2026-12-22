@@ -16,6 +16,11 @@ Programming Exercises and Laboratory Activities, AY 2026-2027
 - **By:** Bihag, Bureros
 - **Link:** [View our Figma wireframe](https://www.figma.com/design/8SEiYGZanzaUpayuYOfrsq/CMSC-3---Wireframe?node-id=1-2)
 
+### Laboratory Exercise 5: Code File
+- **By:** Bihag
+- **File name:** Avril Ivory A. Bihag - Personal Profile.html
+
 ### Laboratory Exercise 6: Code Files
 - **By:** Bihag
 - **File names:** profile-styled6.html, profile.html, selectors.html, style6.css
+
