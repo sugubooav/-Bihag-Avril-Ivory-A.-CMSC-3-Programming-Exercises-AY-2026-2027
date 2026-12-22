@@ -1,0 +1,194 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #2D1B4E;
+  background-color: #F7F0FA;
+  margin: 0;
+  padding: 40px 16px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #E8D5F2;
+  margin: 24px 0;
+}
+
+#profile-card {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 40px;
+  background-color: #FFFFFF;
+  border: 2px solid #7B4FA3;
+  border-radius: 16px;
+}
+
+/* ---------- Headings (group selector) ---------- */
+h1, h2 {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #2D1B4E;
+}
+
+h1 {
+  font-size: 36px;
+  margin: 0;
+  text-align: center;
+}
+
+h2 {
+  font-size: 24px;
+  margin-top: 0;
+}
+
+.tagline {
+  text-align: center;
+  font-style: italic;
+  margin: 4px 0 16px;
+}
+
+/* ---------- Descendant selector ---------- */
+.section b {
+  color: #7B4FA3;
+}
+
+/* ---------- Links: pseudo-classes in LVHA order ---------- */
+a {
+  font-size: 18px;
+}
+
+a:link {
+  color: #7B4FA3;
+}
+
+a:visited {
+  color: #5A3E7A;
+}
+
+a:hover {
+  background-color: #E8D5F2;
+  color: #2D1B4E;
+  text-decoration: none;
+}
+
+a:focus {
+  outline: 3px solid #7B4FA3;
+  outline-offset: 3px;
+}
+
+a:active {
+  background-color: #7B4FA3;
+  color: #FFFFFF;
+}
+
+/* ---------- Navigation (descendant selector: links inside nav) ---------- */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+nav a {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 16px;
+  padding: 6px 16px;
+  border: 2px solid #7B4FA3;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+/* ---------- Sections and :target ----------
+   Clicking a nav link makes the section with the matching id the :target */
+.section {
+  padding: 12px 20px;
+  margin: 16px 0;
+  border-left: 6px solid transparent;
+  border-radius: 10px;
+  scroll-margin-top: 16px;
+}
+
+.section:target {
+  background-color: #F7F0FA;
+  border-left-color: #7B4FA3;
+}
+
+/* ---------- Pseudo-elements ---------- */
+/* Drop cap on the first paragraph of the About section */
+#about p:first-of-type::first-letter {
+  float: left;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 56px;
+  line-height: 1;
+  padding-right: 8px;
+  color: #7B4FA3;
+}
+
+/* Bold opening line for the bucket list quote */
+.bucket::first-line {
+  font-weight: bold;
+}
+
+/* Custom highlight color when the visitor selects text */
+::selection {
+  background-color: #7B4FA3;
+  color: #FFFFFF;
+}
+
+/* ---------- Class selectors ---------- */
+.bucket {
+  background-color: #E8D5F2;
+  border-left: 6px solid #7B4FA3;
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+
+.hobbies {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hobbies li {
+  background-color: #E8D5F2;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 16px;
+}
+
+.hobbies li:hover {
+  background-color: #7B4FA3;
+  color: #FFFFFF;
+}
+
+/* ---------- Attribute selectors ---------- */
+/* Links that leave the page (start with https) get an arrow */
+a[href^="https"]::after {
+  content: " \2197";
+  font-size: 14px;
+}
+
+/* The link that points back to the top of this page */
+a[href="#top"] {
+  display: inline-block;
+  font-size: 16px;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  #profile-card {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}
