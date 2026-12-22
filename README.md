@@ -24,3 +24,7 @@ Programming Exercises and Laboratory Activities, AY 2026-2027
 - **By:** Bihag
 - **File names:** profile-styled6.html, profile.html, selectors.html, style6.css
 
+### Laboratory Exercise 7: Code Files
+- **By:** Bihag
+- **File names:** profile-styled.html, pbb.html, style.css
+
